@@ -1,7 +1,7 @@
 ### Loading parameters:
 Parameter files are either *.csv files in which parameters are mentioned horizontally, and in which every line consists of a new combination of values. Or it contains java-style *.properties in which the parameters are mentioned below eachother, and every parameter has exactly one value.
 
-#### Parameters can reference eachother, eg:
+Parameters can reference eachother, eg:
 root=/gcc/rawdata
 ngsdata=${root}/ngs
 
